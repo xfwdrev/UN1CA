@@ -1,4 +1,4 @@
-if [[ "$TARGET_CODENAME" == "a71" ]]; then
+if [[ "$TARGET_CODENAME" == "a71" || "$TARGET_CODENAME" == "b4q" ]]; then
     return 0;
 fi
 
