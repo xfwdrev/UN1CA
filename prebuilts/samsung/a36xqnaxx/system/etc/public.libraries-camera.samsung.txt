@@ -39,11 +39,11 @@ libImageCropper.camera.samsung.so
 libStride.camera.samsung.so
 libStrideTensorflowLite.camera.samsung.so
 libhumantracking_util.camera.samsung.so
-libFacePreProcessing_jni.camera.samsung.so
 libtensorflowlite_c.2.16.1.camera.samsung.so
-libsecjpeginterface.camera.samsung.so
+libFacePreProcessing_jni.camera.samsung.so
 libMyFilterPlugin.camera.samsung.so
+libsecjpeginterface.camera.samsung.so
 libsurfaceutil.camera.samsung.so
+libcore2nativeutil.camera.samsung.so
 libsecimaging_pdk.camera.samsung.so
 libsecimaging.camera.samsung.so
-libcore2nativeutil.camera.samsung.so
